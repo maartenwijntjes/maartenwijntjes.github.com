@@ -23,7 +23,7 @@ function setup() {
   textAlign(CENTER,CENTER)
   im4.resize(0,130);
 
-  textFont(fontRegular);
+  //textFont(fontRegular);
 
 }
 
